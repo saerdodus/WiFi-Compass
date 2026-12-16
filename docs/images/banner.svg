@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" width="1120" height="210" role="img" aria-labelledby="title desc">
+  <title id="title">Wi-Fi Compass</title>
+  <desc id="desc">A Wi-Fi emblem and two latency traces on a navy background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#0d213c"/><stop offset="1" stop-color="#163d69"/></linearGradient>
+    <linearGradient id="logo" x2="0.7" y2="1"><stop stop-color="#538aff"/><stop offset="1" stop-color="#2454e6"/></linearGradient>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#c0dfff" opacity=".18"/></pattern>
+    <clipPath id="bounds"><rect width="1120" height="210" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1120" height="210" fill="url(#bg)"/>
+    <rect x="580" width="540" height="210" fill="url(#dots)"/>
+    <g fill="none" stroke="#8fb9f7" stroke-width="1.3" opacity=".13"><circle cx="910" cy="105" r="87"/><circle cx="910" cy="105" r="133"/><circle cx="910" cy="105" r="181"/></g>
+    <g transform="translate(54 51)">
+      <rect width="108" height="108" rx="27" fill="url(#logo)"/>
+      <path d="M20 40 Q54 10 88 40 M34 55 Q54 37 74 55" stroke="white" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="54" cy="73" r="9" fill="#73f3d9"/>
+    </g>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="193" y="107" fill="#ffffff" font-size="60" font-weight="700" letter-spacing="-2">Wi-Fi Compass</text>
+      <text x="197" y="146" fill="#a8cbf8" font-size="17" font-weight="600" letter-spacing="3.3">WINDOWS  /  ANDROID  /  CLI</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M667 122 L693 117 720 120 746 89 775 117 802 113 829 119 856 100 883 115 910 45 937 116 964 112 991 118 1018 100 1045 118 1072 110" stroke="#769eff" stroke-width="4"/>
+      <path d="M667 152 L693 148 720 151 746 146 775 151 802 146 829 149 856 144 883 150 910 148 937 151 964 147 991 151 1018 146 1045 150 1072 146" stroke="#60e2c5" stroke-width="4"/>
+    </g>
+    <circle cx="910" cy="45" r="14" fill="#ffb35a" opacity=".16"/><circle cx="910" cy="45" r="6" fill="#ffba69"/>
+    <circle cx="1072" cy="146" r="6" fill="#60e2c5"/>
+  </g>
+</svg>
