@@ -1,0 +1,42 @@
+# Build products, local SDKs and package managers
+**/bin/
+**/obj/
+**/build/
+/android-sdk/
+/apk-build/
+node_modules/
+*.class
+*.exe
+*.dll
+*.apk
+*.aab
+*.idsig
+*.zip
+
+# Signing credentials and local machine settings
+keys/
+.signing/
+*.dpapi
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+.env*
+local.properties
+
+# Network diagnostics and personal data
+measurements.json
+settings*.json
+WiFi-Compass-*.json
+*.csv
+*.log
+*.pcap*
+
+# Editors and OS metadata
+.vs/
+.idea/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db

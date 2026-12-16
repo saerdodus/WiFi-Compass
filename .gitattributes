@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+# Exact lookup keys include spaces and tabs, preserve the original resource bytes.
+*.tsv -text whitespace=-trailing-space
