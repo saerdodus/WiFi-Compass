@@ -4,6 +4,12 @@
 
 <p align="center"><strong>同じ Wi-Fi 名の中から、遅延の少ない安定した接続先を探せます。</strong></p>
 
+<p align="center">
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases/latest/download/WiFi-Compass-Windows-x64.zip"><strong>Windows x64 ポータブル版</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases/latest/download/WiFi-Compass-Android.apk"><strong>Android 10 以降の APK</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases">リリース一覧とチェックサム</a>
+</p>
+
 電波は強いのに、リモートデスクトップの画面がときどき止まる。そんなときに、Wi-Fi Compass は同じネットワーク名のアクセスポイント（AP）を BSSID で区別し、接続にかかる時間や遅延の急増、接続失敗の頻度を比較します。
 
 [ビルド方法](#ビルド方法) &nbsp; · &nbsp; [Windows CLI](./docs/cli.md) &nbsp; · &nbsp; [開発ガイド](./docs/build.md) &nbsp; · &nbsp; [MIT ライセンス](./LICENSE)

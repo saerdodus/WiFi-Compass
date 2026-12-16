@@ -4,6 +4,12 @@
 
 <p align="center"><strong>Find the steadier access point when several share one Wi-Fi name.</strong></p>
 
+<p align="center">
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases/latest/download/WiFi-Compass-Windows-x64.zip"><strong>Windows x64 · Portable ZIP</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases/latest/download/WiFi-Compass-Android.apk"><strong>Android 10+ · APK</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases">All releases &amp; checksums</a>
+</p>
+
 Wi-Fi Compass measures how long connections take, how often they fail and how bad the spikes get. Compare access points (APs) by their individual radio addresses (BSSIDs) before a remote desktop session, a call or a game.
 
 [Build the apps](#build-the-apps) &nbsp; · &nbsp; [Windows CLI](./docs/cli.md) &nbsp; · &nbsp; [Developer guide](./docs/build.md) &nbsp; · &nbsp; [MIT license](./LICENSE)

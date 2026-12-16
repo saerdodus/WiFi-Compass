@@ -4,6 +4,12 @@
 
 <p align="center"><strong>同一个 Wi-Fi 名字下，找出延迟更稳的接入点。</strong></p>
 
+<p align="center">
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases/latest/download/WiFi-Compass-Windows-x64.zip"><strong>Windows x64 便携版</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases/latest/download/WiFi-Compass-Android.apk"><strong>安卓 10+ 安装包</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/saerdodus/WiFi-Compass/releases">所有版本与校验值</a>
+</p>
+
 教室里 Wi-Fi 满格，远程桌面却隔几秒就卡一下？Wi-Fi Compass 会按无线接入点的地址（BSSID）区分同名 Wi-Fi，记录每个接入点（AP）的延迟尖峰和连接失败率，帮你在远程办公、语音通话或游戏之前选好连接。
 
 [编译应用](#编译应用) &nbsp; · &nbsp; [Windows 命令行](./docs/cli.md) &nbsp; · &nbsp; [开发指南](./docs/build.md) &nbsp; · &nbsp; [MIT 许可证](./LICENSE)
