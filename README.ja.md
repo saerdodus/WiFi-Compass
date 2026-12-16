@@ -86,4 +86,8 @@ Windows の PowerShell 7 でリポジトリのルートに移動します。各�
 - JSON レポートにはネットワーク名、BSSID、時刻、メモ、直近 50 件までの関連する測定が含まれます。共有前に内容を確認してください。対応する MIND の学内 Wi-Fi に接続中は、Android 版で関連する SSID もまとめて表示します。
 - [Windows CLI](./docs/cli.md) は UTF-8 の JSON を出力します。`WiFi-CLI.exe optimize --dry-run` で予定を確認できます。接続先を変更するコマンドは、明示的に `--yes` を指定した場合にのみ実行されます。
 
+## コントリビューター
+
+[saerdodus](https://github.com/saerdodus) が Wi-Fi Compass を立ち上げ、メンテナンスを担当しています。[OpenAI Codex](https://github.com/codex) は Windows 版と Android 版の開発、自動テストの作成、ドキュメントの整備を支援しました。
+
 改善の提案やプルリクエストを歓迎します。不具合報告には架空のデータを使い、変更したアプリの[オフラインテスト](./docs/build.md)を実行してください。[MIT ライセンス](./LICENSE)で公開しています。

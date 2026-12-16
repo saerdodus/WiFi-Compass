@@ -86,4 +86,8 @@ Use PowerShell 7 on Windows from the repository root. Build either client indepe
 - JSON reports can contain network names, BSSIDs, timestamps, notes and up to 50 related tests. Review them before sharing. Android also groups the supported MIND campus SSIDs when one is active.
 - The [Windows CLI](./docs/cli.md) provides UTF-8 JSON. Preview a plan with `WiFi-CLI.exe optimize --dry-run`. Commands that switch networks require an explicit `--yes` to execute.
 
+## Contributors
+
+[saerdodus](https://github.com/saerdodus) created and maintains Wi-Fi Compass. [OpenAI Codex](https://github.com/codex) assisted with development of the Windows and Android clients, automated tests and documentation.
+
 Contributions are welcome. Please use synthetic data in issues and run the [offline checks](./docs/build.md) for the client you change. Released under the [MIT license](./LICENSE).

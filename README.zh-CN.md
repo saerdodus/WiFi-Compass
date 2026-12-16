@@ -86,4 +86,8 @@
 - JSON 报告可能包含 Wi-Fi 名称、BSSID、时间、备注和最近 50 次相关测试，分享前请先检查。连接受支持的 MIND 校园网时，安卓端也会把相关网络名归到同一组。
 - [Windows 命令行](./docs/cli.md)输出 UTF-8 JSON，方便脚本或智能助手协作。运行 `WiFi-CLI.exe optimize --dry-run` 可以预览计划。需要换网的命令只有明确加上 `--yes` 才会执行。
 
+## 贡献者
+
+[saerdodus](https://github.com/saerdodus) 发起并维护 Wi-Fi Compass。[OpenAI Codex](https://github.com/codex) 协助开发 Windows 和安卓客户端、编写自动化测试和整理文档。
+
 欢迎提交改进。反馈问题时请使用模拟数据，改动后请运行对应平台的[离线测试](./docs/build.md)。项目采用 [MIT 许可证](./LICENSE)。
